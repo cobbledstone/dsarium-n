@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSArium | Enter the Realm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login-styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="bg-overlay"></div>
+
+  <main class="auth-shell">
+    <div class="logo">
+      <span class="sparkle">✦</span>
+      <h1>DSArium</h1>
+      <p class="tag">Forge your data structures.</p>
+      <span class="sparkle">✦</span>
+    </div>
+
+    <section class="card" id="auth-card" aria-live="polite">
+      <!-- Sign Up Form (default) -->
+      <form id="signup-form" class="form active" autocomplete="off">
+        <h2>Create username</h2>
+        <label class="field">
+          <span>Username</span>
+          <input type="text" id="su-username" name="username" placeholder="e.g. PixelKnight" required minlength="3" />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" id="su-password" name="password" placeholder="••••••••" required minlength="6" />
+        </label>
+        <label class="field">
+          <span>Confirm Password</span>
+          <input type="password" id="su-confirm" name="confirm" placeholder="••••••••" required minlength="6" />
+        </label>
+        <button type="submit" class="btn primary">Begin Quest</button>
+        <p class="switch">Already sworn the oath? <button type="button" class="link" data-switch="login">Log in</button></p>
+        <p class="hint">By signing up, a new adventure begins in the Realm of Structures.</p>
+      </form>
+
+      <!-- Login Form -->
+      <form id="login-form" class="form" autocomplete="off">
+        <h2>Welcome back, adventurer</h2>
+        <label class="field">
+          <span>Username</span>
+          <input type="text" id="li-username" name="username" placeholder="Your guild name" required />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" id="li-password" name="password" placeholder="Secret rune" required />
+        </label>
+        <button type="submit" class="btn primary">Enter Realm</button>
+        <p class="switch">New to the realm? <button type="button" class="link" data-switch="signup">Create account</button></p>
+        <p class="hint">Forgot password? Seek the Oracle (feature placeholder).</p>
+      </form>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> DSArium • A gamified journey through Data Structures</footer>
+  </main>
+
+  <script src="login-script.js"></script>
+</body>
+</html>

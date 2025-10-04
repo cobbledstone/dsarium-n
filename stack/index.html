@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight's Quest - Choose Your Realm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+    
+    <div class="game-container">
+        <!-- Header -->
+        <header class="game-header">
+            <div class="header-content">
+                <div class="user-info">
+                    <span class="username-display" id="usernameDisplay">Guest</span>
+                </div>
+                <h1 class="pixel-title">KNIGHT'S QUEST</h1>
+                <button class="logout-btn" id="logoutBtn">LOGOUT</button>
+            </div>
+            <div class="subtitle">~ Choose Your Mystical Realm ~</div>
+        </header>
+
+        <!-- Knight Character Display -->
+        <div class="knight-container">
+            <div class="knight-sprite" id="knightSprite">
+                <div class="knight-body">
+                    <div class="knight-helmet"></div>
+                    <div class="knight-armor"></div>
+                    <div class="knight-shield"></div>
+                    <div class="knight-sword"></div>
+                </div>
+            </div>
+            <div class="speech-bubble" id="speechBubble">
+                Greetings, brave adventurer! Choose thy realm wisely...
+            </div>
+        </div>
+
+        <!-- Theme Selection Grid -->
+        <div class="theme-selection">
+            <div class="theme-card island-theme" data-theme="island">
+                <div class="theme-icon">🏝️</div>
+                <h2 class="theme-title">ISLAND</h2>
+                <p class="theme-desc">Tropical Paradise</p>
+                <div class="pixel-border"></div>
+            </div>
+
+            <div class="theme-card space-theme" data-theme="space">
+                <div class="theme-icon">🚀</div>
+                <h2 class="theme-title">SPACE</h2>
+                <p class="theme-desc">Cosmic Adventure</p>
+                <div class="pixel-border"></div>
+            </div>
+
+            <div class="theme-card tokyo-theme" data-theme="tokyo">
+                <div class="theme-icon">🌃</div>
+                <h2 class="theme-title">TOKYO NIGHTLIFE</h2>
+                <p class="theme-desc">Neon Dreams</p>
+                <div class="pixel-border"></div>
+            </div>
+
+            <div class="theme-card barbie-theme" data-theme="barbie">
+                <div class="theme-icon">💖</div>
+                <h2 class="theme-title">BARBIE DREAMWORLD</h2>
+                <p class="theme-desc">Pink Fantasy</p>
+                <div class="pixel-border"></div>
+            </div>
+        </div>
+
+        <!-- Stats Display (90s game aesthetic) -->
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-label">HP:</span>
+                <div class="stat-bar">
+                    <div class="stat-fill hp-fill"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">MP:</span>
+                <div class="stat-bar">
+                    <div class="stat-fill mp-fill"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">GOLD:</span>
+                <span class="stat-value">999</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="game-footer">
+            <div class="controls-hint">
+                [CLICK] to select realm • [ESC] to exit
+            </div>
+        </footer>
+    </div>
+
+    <!-- Selection Modal -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-content">
+            <h2 class="modal-title">CONFIRM SELECTION</h2>
+            <p class="modal-text" id="modalText">Enter the Island Realm?</p>
+            <div class="modal-buttons">
+                <button class="pixel-button confirm-btn" id="confirmBtn">YES</button>
+                <button class="pixel-button cancel-btn" id="cancelBtn">NO</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

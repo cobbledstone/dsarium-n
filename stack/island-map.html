@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Island Realm - Map Selection</title>
+    <link rel="stylesheet" href="island-style.css">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+    
+    <div class="game-container">
+        <!-- Header -->
+        <header class="game-header">
+            <h1 class="pixel-title">ISLAND REALM</h1>
+            <div class="subtitle">~ Select Your Destination ~</div>
+        </header>
+
+        <!-- Back Button -->
+        <button class="back-button" onclick="window.location.href='index.html'">
+            ← BACK TO REALMS
+        </button>
+
+        <!-- Map Display -->
+        <div class="map-container">
+            <div class="map-grid">
+                <!-- Map Location 1 -->
+                <div class="map-location beach-location" data-location="beach">
+                    <div class="location-icon">🏖️</div>
+                    <h3 class="location-name">CRYSTAL BEACH</h3>
+                    <p class="location-level">Level 1-5</p>
+                    <div class="location-status unlocked">UNLOCKED</div>
+                </div>
+
+                <!-- Map Location 2 -->
+                <div class="map-location jungle-location" data-location="jungle">
+                    <div class="location-icon">🌴</div>
+                    <h3 class="location-name">MYSTIC JUNGLE</h3>
+                    <p class="location-level">Level 6-10</p>
+                    <div class="location-status unlocked">UNLOCKED</div>
+                </div>
+
+                <!-- Map Location 3 -->
+                <div class="map-location volcano-location" data-location="volcano">
+                    <div class="location-icon">🌋</div>
+                    <h3 class="location-name">FIRE VOLCANO</h3>
+                    <p class="location-level">Level 11-15</p>
+                    <div class="location-status locked">LOCKED</div>
+                </div>
+
+                <!-- Map Location 4 -->
+                <div class="map-location temple-location" data-location="temple">
+                    <div class="location-icon">🏛️</div>
+                    <h3 class="location-name">ANCIENT TEMPLE</h3>
+                    <p class="location-level">Level 16-20</p>
+                    <div class="location-status locked">LOCKED</div>
+                </div>
+
+                <!-- Map Location 5 -->
+                <div class="map-location cave-location" data-location="cave">
+                    <div class="location-icon">⛰️</div>
+                    <h3 class="location-name">CRYSTAL CAVES</h3>
+                    <p class="location-level">Level 21-25</p>
+                    <div class="location-status locked">LOCKED</div>
+                </div>
+
+                <!-- Map Location 6 - Boss -->
+                <div class="map-location boss-location" data-location="boss">
+                    <div class="location-icon">👹</div>
+                    <h3 class="location-name">ISLAND GUARDIAN</h3>
+                    <p class="location-level">BOSS - Level 30</p>
+                    <div class="location-status locked">LOCKED</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Knight Status Panel -->
+        <div class="knight-panel">
+            <div class="knight-avatar">
+                <div class="mini-knight">⚔️</div>
+            </div>
+            <div class="knight-info">
+                <h3>SIR KNIGHT</h3>
+                <div class="info-row">
+                    <span>Level:</span>
+                    <span class="value">1</span>
+                </div>
+                <div class="info-row">
+                    <span>HP:</span>
+                    <div class="mini-bar">
+                        <div class="mini-fill hp"></div>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <span>MP:</span>
+                    <div class="mini-bar">
+                        <div class="mini-fill mp"></div>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <span>Gold:</span>
+                    <span class="value gold">999</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Legend -->
+        <div class="map-legend">
+            <h3 class="legend-title">MAP LEGEND</h3>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="legend-icon unlocked">✓</span>
+                    <span>Unlocked</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon locked">🔒</span>
+                    <span>Locked</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon boss">👑</span>
+                    <span>Boss Area</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Box -->
+        <div class="info-box" id="infoBox">
+            <h3 id="infoTitle">Welcome to Island Realm!</h3>
+            <p id="infoText">Select a location to begin your adventure. Complete areas to unlock new zones!</p>
+        </div>
+    </div>
+
+    <!-- Selection Modal -->
+    <div class="modal" id="locationModal">
+        <div class="modal-content">
+            <h2 class="modal-title" id="modalTitle">CRYSTAL BEACH</h2>
+            <p class="modal-description" id="modalDescription">
+                A peaceful beach with crystal clear waters. Perfect for beginners!
+            </p>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <span class="detail-label">Difficulty:</span>
+                    <span class="detail-value" id="modalDifficulty">Easy</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Enemies:</span>
+                    <span class="detail-value" id="modalEnemies">Crabs, Seagulls</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Rewards:</span>
+                    <span class="detail-value" id="modalRewards">100 Gold, Beach Sword</span>
+                </div>
+            </div>
+            <div class="modal-buttons">
+                <button class="pixel-button enter-btn" id="enterBtn">ENTER</button>
+                <button class="pixel-button cancel-btn" id="cancelBtn">CANCEL</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="island-script.js"></script>
+</body>
+</html>
